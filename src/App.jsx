@@ -9,7 +9,7 @@ import AdminQuestionForm from "./components/AdminQuestionForm.jsx";
 import questions from "./data/questions.js";
 
 const App = () => (
-  <div className="app-layout">
+  <>
     <Header />
 
     <main className="main-content">
@@ -41,7 +41,7 @@ const App = () => (
     </main>
 
     <Footer />
-  </div>
+  </>
 );
 
 export default App;
