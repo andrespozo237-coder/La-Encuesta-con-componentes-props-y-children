@@ -1,5 +1,9 @@
 const AdminQuestionForm = () => (
   <form className="form" aria-label="Formulario para agregar pregunta">
+    <p className="panel-description">
+      Pantalla de administración para crear y agregar nuevas preguntas a la encuesta.
+    </p>
+
     <div className="form-field">
       <label htmlFor="admin-question-text">Texto de la pregunta</label>
       <input

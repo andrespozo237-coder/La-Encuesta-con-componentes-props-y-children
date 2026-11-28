@@ -1,5 +1,9 @@
 const RegisterForm = () => (
   <form className="form" aria-label="Formulario de registro">
+    <p className="panel-description">
+      Pantalla del estudiante para registrarse antes de responder la encuesta.
+    </p>
+
     <div className="form-field">
       <label htmlFor="register-name">Nombre completo</label>
       <input
