@@ -1,0 +1,20 @@
+.option {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.45rem 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-control);
+  background-color: var(--surface);
+}
+
+.radio {
+  accent-color: var(--primary);
+  cursor: pointer;
+}
+
+.label {
+  cursor: pointer;
+  font-size: 0.93rem;
+  flex: 1;
+}

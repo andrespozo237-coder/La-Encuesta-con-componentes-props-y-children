@@ -1,6 +1,8 @@
+import styles from "./Footer.module.css";
+
 const Footer = () => (
-  <footer className="site-footer">
-    <p>Universidad de las Fuerzas Armadas ESPE</p>
+  <footer className={styles.footer}>
+    <p className={styles.text}>Universidad de las Fuerzas Armadas ESPE</p>
   </footer>
 );
 

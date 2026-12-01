@@ -27,10 +27,10 @@ Otros scripts disponibles en `package.json`:
 
 - `index.html`: documento HTML raíz (`lang="es"`).
 - `src/main.jsx`: monta `<App />` con `StrictMode` en `#root`.
-- `src/App.jsx`: compone las tres pantallas dentro de `<main>` usando `Panel` y pasa los datos por `props`.
-- `src/index.css`: estilos generales, cuadrícula de tres columnas y foco visible (`:focus-visible`).
+- `src/App.jsx` y `src/App.module.css`: compone las tres pantallas dentro de `<main>` usando `Panel` y pasa los datos por `props`.
+- `src/index.css`: variables CSS globales, reset base, `#root` y foco visible (`:focus-visible`).
 - `src/data/questions.js`: arreglo con las 3 preguntas de prueba.
-- `src/components/`: un componente por archivo (`export default`):
+- `src/components/`: un componente por archivo (`export default`) junto a su módulo de estilos `.module.css`:
   - `Header.jsx` y `Footer.jsx`: encabezado y pie semánticos de la página.
   - `Panel.jsx`: contenedor `<section>` reutilizable con `aria-labelledby` y `children`.
   - `RegisterForm.jsx`: formulario de registro (nombre, correo con `aria-describedby` y carrera).

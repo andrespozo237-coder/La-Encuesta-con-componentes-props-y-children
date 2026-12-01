@@ -1,6 +1,10 @@
+import styles from "./Panel.module.css";
+
 const Panel = ({ id, title, children }) => (
-  <section className="panel" aria-labelledby={`${id}-title`}>
-    <h2 id={`${id}-title`}>{title}</h2>
+  <section className={styles.panel} aria-labelledby={`${id}-title`}>
+    <h2 id={`${id}-title`} className={styles.title}>
+      {title}
+    </h2>
     {children}
   </section>
 );

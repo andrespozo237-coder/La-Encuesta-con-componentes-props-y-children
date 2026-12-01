@@ -7,12 +7,13 @@ import ChoiceOption from "./components/ChoiceOption.jsx";
 import TextAnswer from "./components/TextAnswer.jsx";
 import AdminQuestionForm from "./components/AdminQuestionForm.jsx";
 import questions from "./data/questions.js";
+import styles from "./App.module.css";
 
 const App = () => (
   <>
     <Header />
 
-    <main className="main-content">
+    <main className={styles.main}>
       <Panel id="register" title="Registro">
         <RegisterForm />
       </Panel>
