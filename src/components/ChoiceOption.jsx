@@ -1,6 +1,6 @@
 import styles from "./ChoiceOption.module.css";
 
-const ChoiceOption = ({ questionId, option }) => {
+const ChoiceOption = ({ questionId, option, checked, onAnswer }) => {
   const inputId = `q-${questionId}-opt-${option.value}`;
 
   return (
@@ -11,6 +11,8 @@ const ChoiceOption = ({ questionId, option }) => {
         type="radio"
         name={`question-${questionId}`}
         value={option.value}
+        checked={checked}
+        onChange={() => onAnswer(questionId, option.value)}
       />
       <label className={styles.label} htmlFor={inputId}>
         {option.label}
