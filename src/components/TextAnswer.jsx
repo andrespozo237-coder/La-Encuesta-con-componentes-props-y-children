@@ -1,6 +1,6 @@
 import styles from "./TextAnswer.module.css";
 
-const TextAnswer = ({ questionId }) => {
+const TextAnswer = ({ questionId, value, onAnswer }) => {
   const textareaId = `q-${questionId}-answer`;
 
   return (
@@ -14,6 +14,8 @@ const TextAnswer = ({ questionId }) => {
         name={`question-${questionId}`}
         rows={3}
         placeholder="Escribe aquí tu respuesta..."
+        value={value}
+        onChange={(event) => onAnswer(questionId, event.target.value)}
       />
     </div>
   );
